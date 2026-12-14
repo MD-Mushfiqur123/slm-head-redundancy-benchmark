@@ -204,7 +204,7 @@ whose sensitivity concentrates in a few idiosyncratic calibration sequences.
 \begin{proof}
 For the negative log-likelihood $\mathcal{L}=-\log p(X;\boldsymbol{\alpha})$, the
 identity $\mathbf{H}=\mathcal{F}$ holds in expectation under the model
-distribution (Levenberg--Marquardt/Fisher--Berenstein equivalence); replacing the
+distribution (Levenberg--Marquardt/Hessian--Fisher equivalence); replacing the
 model distribution by the empirical distribution gives the standard lower-bound
 argument, $\mathbf{H}_{(l,h),(l,h)}=\mathrm{Var}\big[\partial\log p/\partial\alpha_{l,h}\big]+\mathbb{E}[\partial\log p/\partial\alpha_{l,h}]^{2}$,
 whose empirical estimate is Eq.~\ref{eq:fisher}.
@@ -807,7 +807,8 @@ Future work: (i)~per-layer low-rank repayment coupled to the sensitivity map,
 with the measured 15.0--56.9\% whole-model repayment as the baseline to beat;
 (ii)~Mixture-of-Experts routing; and (iii)~on-chip SRAM deployment, where the
 Theorem-3 algebra directly determines tile budgets. All code, raw telemetry,
-and artefacts are released for independent verification.
+and artefacts are released for independent verification at
+\url{https://github.com/MD-Mushfiqur123/slm-head-redundancy-benchmark}.
 
 \emph{Deployment recommendations.} For sub-billion decoders: (1)~do not trust
 static magnitude---parameter norms are functionally uncorrelated with head necessity,
